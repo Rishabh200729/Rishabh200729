@@ -1,93 +1,80 @@
 <div align="center">
 
-# Rishabh Dutt
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a3a34&height=175&section=header&text=Rishabh%20Dutt&fontSize=50&fontColor=7be3c3&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20PostgreSQL%20%C2%B7%20LLM%20APIs&descAlignY=62&descSize=16&descColor=c9d1d9" width="100%" alt="Rishabh Dutt header banner" />
 
-**Full-Stack Developer** · MERN · PostgreSQL · LLM APIs
+<p>Building scalable full-stack web applications and GenAI-powered tools from database to interface.</p>
 
-Web Developer specializing in the MERN Stack, PostgreSQL & GenAI — building scalable full-stack applications and AI-powered solutions.
-
-
-[GitHub](https://github.com/Rishabh200729) · [LinkedIn](https://www.linkedin.com/in/rishabh-dutt-a05a66210) · [Email](mailto:rishabhdutt792@gmail.com)
+<p>
+  <a href="https://github.com/Rishabh200729"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rishabh-dutt-a05a66210"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:rishabhdutt792@gmail.com"><img src="https://img.shields.io/badge/Email-7be3c3?style=for-the-badge&logo=gmail&logoColor=181717" alt="Email" /></a>
+</p>
 
 </div>
 
-<br>
+<br/>
 
-## Stack
+## Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,firebase,pytorch,sklearn,fastapi,git,docker,vercel&perline=9&theme=dark" alt="Tech Stack Icons" />
+  <br/><br/>
+  <sub>
+    <b>Languages:</b> C++ · Python · JavaScript · TypeScript &nbsp;|&nbsp;
+    <b>Frontend:</b> React · Next.js · Tailwind CSS<br/>
+    <b>Backend &amp; Data:</b> Node.js · Express · MongoDB · PostgreSQL · Firebase &nbsp;|&nbsp;
+    <b>ML / AI:</b> PyTorch · scikit-learn · FastAPI &nbsp;|&nbsp;
+    <b>Tools:</b> Git · Docker · Vercel
+  </sub>
+</div>
+
+<br/>
+
+## Featured Projects
 
 <table>
-<tr>
-<td><b>Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/C++-1a1a1a?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-1a1a1a?style=flat-square&logo=typescript&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td>
-<img src="https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-1a1a1a?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-1a1a1a?style=flat-square&logo=tailwindcss&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><b>Backend & Data</b></td>
-<td>
-<img src="https://img.shields.io/badge/Node.js-1a1a1a?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-1a1a1a?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-1a1a1a?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-1a1a1a?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-1a1a1a?style=flat-square&logo=firebase&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><b>ML / AI</b></td>
-<td>
-<img src="https://img.shields.io/badge/PyTorch-1a1a1a?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-1a1a1a?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-1a1a1a?style=flat-square&logo=fastapi&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-1a1a1a?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-1a1a1a?style=flat-square&logo=vercel&logoColor=white" />
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rishabh200729/FinScribe">FinScribe</a></h3>
+      <p>Self-learning financial transaction categorizer powered by a two-stage Dynamic Exemplar Engine (zero-shot cosine similarity + few-shot matching) on Sentence Transformers — macro F1 &gt; 0.90, running fully locally.</p>
+      <sub><code>FastAPI</code> <code>Streamlit</code> <code>Sentence Transformers</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rishabh200729/Finance-Tracker">Smart Finance Tracker</a></h3>
+      <p>Full-stack financial management app pairing a type-safe web frontend and relational database with Gemini API integration.</p>
+      <sub><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Gemini API</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rishabh200729/EventsNearMe">Events Near Me</a></h3>
+      <p>Real-time local event discovery platform for exploring activities and happenings around you.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rishabh200729/MEDVAULT">MedVault AI</a></h3>
+      <p>Centralized medical identity ecosystem combining AI OCR, role-based access control, and emergency QR codes.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Traffic Monitoring — YOLOv8</h3>
+      <p>Real-time computer vision traffic monitoring system built during an internship at Thapar Institute of Engineering and Technology.</p>
+      <sub><code>YOLOv8</code> <code>Computer Vision</code> <code>Internship Project</code></sub>
+    </td>
+  </tr>
 </table>
 
-<br>
+<br/>
 
-## Projects
-
-**[FinScribe](https://github.com/Rishabh200729/FinScribe)**
-Self-learning financial transaction categorizer. A two-stage Dynamic Exemplar Engine (zero-shot cosine similarity + few-shot matching) on Sentence Transformer embeddings — macro F1 above 0.90, runs fully local via FastAPI + Streamlit.
-
-**[Smart Finance Tracker](https://github.com/Rishabh200729/Finance-Tracker)**
-Full-stack financial management app built with Next.js, TypeScript, PostgreSQL, and the Gemini API.
-
-**[Events Near Me](https://github.com/Rishabh200729/EventsNearMe)**
-Discover local events and activities happening around you in real time.
-
-**[MedVault AI](https://github.com/Rishabh200729/MEDVAULT)**
-Centralized medical identity ecosystem with AI OCR, role-based access, and emergency QR codes.
-
-**Traffic Monitoring — YOLOv8**
-Real-time traffic monitoring system built during an internship at Thapar Institute of Engineering and Technology.
-
-<br>
-
-## Activity
+## GitHub Activity
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishabh200729&background=0d1117&border=30363d&stroke=30363d&ring=8b949e&fire=8b949e&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=6e7681&hide_border=false" alt="GitHub Streak" height="150"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishabh200729&background=0d1117&border=30363d&stroke=30363d&ring=7be3c3&fire=7be3c3&currStreakLabel=7be3c3&sideLabels=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=6e7681&hide_border=false" height="165" alt="GitHub Streak" />
+  &nbsp;
 </div>
 
+<br/>
+
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishabh200729&bg_color=0d1117&color=8b949e&line=8b949e&point=c9d1d9&area=false&hide_border=true&hide_title=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishabh200729&bg_color=0d1117&color=8b949e&line=7be3c3&point=c9d1d9&area=true&area_color=7be3c3&hide_border=true&hide_title=true" width="100%" alt="Contribution Graph" />
 </div>
