@@ -7,7 +7,7 @@
 Web Developer specializing in the MERN Stack, PostgreSQL & GenAI — building scalable full-stack applications and AI-powered solutions.
 
 
-[GitHub](https://github.com/Rishabh200729) · [LinkedIn](https://www.linkedin.com/in/rishabh-dutt-a05a66210) · [Email](mailto:your-email@example.com)
+[GitHub](https://github.com/Rishabh200729) · [LinkedIn](https://www.linkedin.com/in/rishabh-dutt-a05a66210) · [Email](mailto:rishabhdutt792@gmail.com)
 
 </div>
 
